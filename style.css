@@ -3,6 +3,12 @@ body{
     flex-direction:column;
     margin: 15px;
 }
+#digitCnt{
+    text-align: center;
+    justify-content: center;
+    align-self: center;
+    align-items: center;
+}
 #calculatorSpace{
     flex: auto;
     height: 90vh;
@@ -57,7 +63,7 @@ height: 5.5vh;
 .numerics{
     background-color: aqua;
 }
-.operators,.numerics{
+.operators,.numerics,.equals{
     flex: 0 0 calc(100%/4);
     flex-wrap: wrap;
     box-sizing: border-box;
@@ -72,7 +78,7 @@ height: 5.5vh;
     height: 5vh;
 }
 .clearBtns{
-    flex: 0 0 calc(100%/3);
+    flex: 1;
     flex-wrap: wrap;
     box-sizing: border-box;
    border: 1px solid black;
